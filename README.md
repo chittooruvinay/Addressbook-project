@@ -27,7 +27,7 @@ After every update, the file is rewritten to keep data persistent.
 contacts.csv stores:
 <total_contacts>
 name,mobile,email
-name,mobile,email
+
 
 🚀 Technologies Used
 
